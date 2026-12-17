@@ -70,6 +70,8 @@
   p { margin: 0; }
   a { color: inherit; }
   img, svg { display: block; }
+  body { overflow-x: hidden; }
+  .wrap > *, .biz-grid > *, .values-grid > *, .contact-grid > *, .mini-grid > *, .foot-grid > * { min-width: 0; }
   .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
   .eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
   .section { padding: 96px 0; }
@@ -101,6 +103,7 @@
   .nav a:hover { color: #fff; }
   .nav .btn { padding: 10px 18px; color: var(--navy); }
   @media (max-width: 860px) { .nav a:not(.btn) { display: none; } }
+  @media (max-width: 560px) { .section, .feature { padding: 64px 0; } .hero { padding: 128px 0 72px; } .panel { padding: 18px; } .mini-grid { grid-template-columns: 1fr; } .reg .row { grid-template-columns: 1fr; gap: 2px; } .cta-box { padding: 32px 24px; } .brand span { display: none; } .wrap { padding: 0 18px; } }
 
   /* Hero */
   .hero {
@@ -110,7 +113,7 @@
   }
   .hero::after { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(to bottom, #000 30%, transparent 90%); pointer-events: none; }
   .hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
-  @media (max-width: 960px) { .hero .wrap { grid-template-columns: 1fr; } .hero-visual { display: none; } }
+  @media (max-width: 960px) { .hero .wrap { grid-template-columns: 1fr; } .hero .hero-visual { display: none; } }
   .pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 8px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); font-size: 14px; color: #d6deea; margin-bottom: 26px; }
   .pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(232,163,61,.25); margin-left: 6px; }
   .hero h1 { color: #fff; font-size: clamp(38px, 5.4vw, 62px); font-weight: 800; letter-spacing: -0.035em; margin-bottom: 22px; }
