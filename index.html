@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anyware Group of Companies Ltd · Buea, Cameroon</title>
+<meta name="description" content="Anyware Group of Companies Ltd is a Cameroonian company based in Molyko, Buea. We run AnyWiFi community internet, KOLA logistics and delivery, Food Corner, and build software.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://anywaregroups.com/">
+<meta property="og:title" content="Anyware Group of Companies Ltd">
+<meta property="og:description" content="Internet, logistics, food and software from Molyko, Buea, Cameroon.">
+<meta property="og:url" content="https://anywaregroups.com/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Anyware Group of Companies Ltd",
+  "legalName": "ANYWARE GROUP OF COMPANIES LTD",
+  "url": "https://anywaregroups.com/",
+  "telephone": "+237678313613",
+  "email": "info@anywaregroups.com",
+  "foundingDate": "2024-07-17",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "UB Street, Molyko",
+    "addressLocality": "Buea",
+    "addressRegion": "South West Region",
+    "addressCountry": "CM"
+  }
+}
+</script>
+<style>
+  :root {
+    --ink: #0f1b2d;
+    --muted: #5a6779;
+    --line: #e3e8ef;
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --brand: #0b5cad;
+    --brand-deep: #083f78;
+    --accent: #f2a516;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  a { color: var(--brand); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+  header.top {
+    position: sticky; top: 0; z-index: 5;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: saturate(160%) blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; }
+  .brand svg { width: 34px; height: 34px; }
+  .brand small { display: block; font-weight: 500; color: var(--muted); font-size: 12px; line-height: 1; }
+  nav a { margin-left: 22px; text-decoration: none; color: var(--ink); font-weight: 500; font-size: 15px; }
+  nav a:hover { color: var(--brand); }
+  @media (max-width: 640px) { nav a:not(.cta) { display: none; } }
+  nav a.cta { background: var(--brand); color: #fff; padding: 8px 14px; border-radius: 8px; }
+  nav a.cta:hover { background: var(--brand-deep); color: #fff; }
+
+  .hero {
+    background: linear-gradient(135deg, var(--brand-deep), var(--brand) 60%, #1478d4);
+    color: #fff;
+    padding: 84px 0 92px;
+  }
+  .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; margin: 0 0 18px; max-width: 760px; letter-spacing: -0.5px; }
+  .hero p { font-size: 19px; max-width: 640px; margin: 0 0 30px; color: #dbe8f7; }
+  .hero .where { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.12); padding: 6px 12px; border-radius: 999px; font-size: 14px; margin-bottom: 22px; }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 600; text-decoration: none; }
+  .btn.light { background: #fff; color: var(--brand-deep); }
+  .btn.ghost { border: 1px solid rgba(255,255,255,.5); color: #fff; margin-left: 10px; }
+
+  section { padding: 72px 0; }
+  section h2 { font-size: 30px; margin: 0 0 10px; letter-spacing: -0.3px; }
+  section .lead { color: var(--muted); max-width: 680px; margin: 0 0 36px; font-size: 17px; }
+
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+  .card .icon { width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center; background: #e8f1fb; color: var(--brand); margin-bottom: 14px; }
+  .card h3 { margin: 0 0 6px; font-size: 19px; }
+  .card p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+  .card a { font-weight: 600; font-size: 15px; text-decoration: none; }
+
+  .about { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .about .cols { display: grid; gap: 40px; grid-template-columns: 1.3fr 1fr; }
+  @media (max-width: 800px) { .about .cols { grid-template-columns: 1fr; } }
+  dl.facts { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 18px; font-size: 15px; }
+  dl.facts dt { color: var(--muted); }
+  dl.facts dd { margin: 0; font-weight: 600; }
+
+  .contact .cols { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .contact .card strong { display: block; font-size: 17px; margin-bottom: 4px; }
+  .contact .card span { color: var(--muted); font-size: 14px; }
+  .map { margin-top: 18px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #e9eef4; }
+  .map iframe { display: block; width: 100%; height: 320px; border: 0; }
+
+  footer { background: var(--ink); color: #b7c2d0; padding: 40px 0; font-size: 14px; }
+  footer .cols { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; }
+  footer strong { color: #fff; }
+  footer a { color: #fff; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b5cad"/><path d="M18 46 30 16h4l12 30h-6l-3-8H27l-3 8zm11-13h6l-3-9z" fill="#fff"/><circle cx="48" cy="18" r="4" fill="#f2a516"/></svg>
+      <span>Anyware Group<small>of Companies Ltd</small></span>
+    </a>
+    <nav>
+      <a href="#businesses">What we do</a>
+      <a href="#about">About</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="where">📍 Molyko, Buea · South West Region, Cameroon</div>
+      <h1>Everyday services for Cameroon, built in Buea.</h1>
+      <p>Anyware Group of Companies Ltd runs affordable community internet, logistics and delivery, a restaurant, and builds the software behind them.</p>
+      <a class="btn light" href="#businesses">Our businesses</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="businesses">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="lead">Each of our businesses is run by Anyware Group of Companies Ltd from our head office in Molyko, Buea.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><path d="M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
+          <h3>AnyWiFi</h3>
+          <p>Pay-as-you-go WiFi for homes, hostels and neighbourhoods. Customers buy daily, weekly or monthly plans with Mobile Money and manage them in the AnyWiFi app, available on Android and iPhone.</p>
+          <a href="https://anywifi.dlite.space">Visit AnyWiFi →</a>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+          <h3>KOLA</h3>
+          <p>Logistics and delivery: parcels, errands and business deliveries, booked and tracked from your phone.</p>
+          <a href="https://switkola.com">Visit KOLA →</a>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v8a3 3 0 0 0 3 3v7"/><path d="M10 3v8a3 3 0 0 1-3 3"/><path d="M7 3v6"/><path d="M17 21V3c-2 1-3 4-3 7s1 4 3 4"/></svg></div>
+          <h3>Food Corner</h3>
+          <p>Our restaurant serving fresh, affordable meals, with orders for pick-up and delivery.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m13 5-2 14"/></svg></div>
+          <h3>Software development</h3>
+          <p>Mobile apps, websites, payment integrations and business systems for companies in Cameroon and beyond.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap cols">
+      <div>
+        <h2>About us</h2>
+        <p>Anyware Group of Companies Ltd is a private limited liability company registered in the Republic of Cameroon under the OHADA Uniform Act, with its registered office in Molyko, Buea.</p>
+        <p>We started in 2024 to bring practical, affordable services to the people of Buea and the South West Region: internet people can pay for a day at a time, deliveries they can track, good food, and the software that ties it all together.</p>
+      </div>
+      <div class="card">
+        <dl class="facts">
+          <dt>Legal name</dt><dd>ANYWARE GROUP OF COMPANIES LTD</dd>
+          <dt>Legal form</dt><dd>Private Limited Company</dd>
+          <dt>Registered</dt><dd>17 July 2024</dd>
+          <dt>RCCM no.</dt><dd>RC/BUA/2024/B/0154</dd>
+          <dt>Tax ID (NIU)</dt><dd>M072416929360N</dd>
+          <dt>Head office</dt><dd>Molyko, UB Street, Buea, Cameroon</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact us</h2>
+      <p class="lead">Visit our head office, call us, or send an email.</p>
+      <div class="cols">
+        <div class="card">
+          <strong>Head office</strong>
+          Molyko, UB Street<br>Buea, Fako Division<br>South West Region, Cameroon
+        </div>
+        <div class="card">
+          <strong>Phone</strong>
+          <a href="tel:+237678313613">+237 678 313 613</a><br>
+          <span>Monday to Saturday, 8:00 to 18:00</span>
+        </div>
+        <div class="card">
+          <strong>Email</strong>
+          <a href="mailto:info@anywaregroups.com">info@anywaregroups.com</a><br>
+          <span>We reply within one working day.</span>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map of Molyko, Buea" loading="lazy" referrerpolicy="no-referrer"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=9.272%2C4.143%2C9.302%2C4.163&amp;layer=mapnik&amp;marker=4.1531%2C9.2871"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <strong>ANYWARE GROUP OF COMPANIES LTD</strong><br>
+      Molyko, UB Street, Buea, South West Region, Cameroon<br>
+      Tel: <a href="tel:+237678313613">+237 678 313 613</a> · <a href="mailto:info@anywaregroups.com">info@anywaregroups.com</a>
+    </div>
+    <div>
+      RCCM: RC/BUA/2024/B/0154 · NIU: M072416929360N<br>
+      <a href="privacy.html">Privacy policy</a> · © <span id="y">2026</span> Anyware Group of Companies Ltd
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
