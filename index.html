@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anyware Group of Companies Ltd · Buea, Cameroon</title>
-<meta name="description" content="Anyware Group of Companies Ltd is a Cameroonian company based in Molyko, Buea. We run AnyWiFi community internet, KOLA logistics and delivery, Food Corner, and build software.">
+<title>Anyware Group of Companies Ltd | Internet, Logistics, Food Processing &amp; Software · Buea, Cameroon</title>
+<meta name="description" content="Anyware Group of Companies Ltd is a Cameroonian company headquartered in Molyko, Buea. We operate AnyWiFi community internet, KOLA delivery and logistics, Food Corner processed foods, and build software for businesses.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://anywaregroups.com/">
 <meta property="og:title" content="Anyware Group of Companies Ltd">
-<meta property="og:description" content="Internet, logistics, food and software from Molyko, Buea, Cameroon.">
+<meta property="og:description" content="Internet, logistics, processed foods and software, built in Buea, Cameroon.">
 <meta property="og:url" content="https://anywaregroups.com/">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#0a1f3d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -18,218 +22,580 @@
   "name": "Anyware Group of Companies Ltd",
   "legalName": "ANYWARE GROUP OF COMPANIES LTD",
   "url": "https://anywaregroups.com/",
+  "logo": "https://anywaregroups.com/favicon.svg",
   "telephone": "+237678313613",
   "email": "info@anywaregroups.com",
   "foundingDate": "2024-07-17",
+  "taxID": "M072416929360N",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "UB Street, Molyko",
     "addressLocality": "Buea",
     "addressRegion": "South West Region",
     "addressCountry": "CM"
-  }
+  },
+  "sameAs": ["https://switkola.com"]
 }
 </script>
 <style>
   :root {
-    --ink: #0f1b2d;
-    --muted: #5a6779;
-    --line: #e3e8ef;
-    --bg: #f6f8fb;
-    --card: #ffffff;
-    --brand: #0b5cad;
-    --brand-deep: #083f78;
-    --accent: #f2a516;
+    --navy: #0a1f3d;
+    --navy-2: #102a52;
+    --ink: #0d1726;
+    --text: #3b4658;
+    --muted: #6b7687;
+    --line: #e4e8ee;
+    --soft: #f5f7fa;
+    --white: #ffffff;
+    --gold: #e8a33d;
+    --gold-soft: #fdf3e2;
+    --wifi: #1f6feb;  --wifi-soft: #e9f1ff;
+    --kola: #0f9d6b;  --kola-soft: #e6f6ef;
+    --food: #d9622b;  --food-soft: #fdeee6;
+    --soft-w: #6d4ae0; --soft-w-soft: #f0ecfd;
+    --radius: 16px;
+    --shadow: 0 1px 2px rgba(13,23,38,.04), 0 8px 24px rgba(13,23,38,.06);
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
   body {
     margin: 0;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    color: var(--ink);
-    background: var(--bg);
-    line-height: 1.6;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
   }
-  a { color: var(--brand); }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3, h4 { color: var(--ink); line-height: 1.2; margin: 0; letter-spacing: -0.02em; }
+  p { margin: 0; }
+  a { color: inherit; }
+  img, svg { display: block; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  .section { padding: 96px 0; }
+  .section-head { max-width: 720px; margin-bottom: 52px; }
+  .section-head h2 { font-size: clamp(30px, 3.6vw, 42px); margin-bottom: 16px; }
+  .section-head p { font-size: 18px; color: var(--muted); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 12px; font-weight: 700; font-size: 15px; text-decoration: none; transition: transform .15s ease, background .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-gold { background: var(--gold); color: var(--navy); box-shadow: 0 6px 18px rgba(232,163,61,.35); }
+  .btn-gold:hover { background: #f0b257; }
+  .btn-line { border: 1.5px solid rgba(255,255,255,.35); color: #fff; }
+  .btn-line:hover { background: rgba(255,255,255,.08); }
+  .btn-dark { background: var(--navy); color: #fff; }
+  .btn-dark:hover { background: var(--navy-2); }
+  .link-arrow { font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+  .link-arrow:hover { gap: 10px; }
+  .link-arrow { transition: gap .15s ease; }
 
-  header.top {
-    position: sticky; top: 0; z-index: 5;
-    background: rgba(255,255,255,.94);
-    backdrop-filter: saturate(160%) blur(8px);
-    border-bottom: 1px solid var(--line);
-  }
-  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; }
-  .brand svg { width: 34px; height: 34px; }
-  .brand small { display: block; font-weight: 500; color: var(--muted); font-size: 12px; line-height: 1; }
-  nav a { margin-left: 22px; text-decoration: none; color: var(--ink); font-weight: 500; font-size: 15px; }
-  nav a:hover { color: var(--brand); }
-  @media (max-width: 640px) { nav a:not(.cta) { display: none; } }
-  nav a.cta { background: var(--brand); color: #fff; padding: 8px 14px; border-radius: 8px; }
-  nav a.cta:hover { background: var(--brand-deep); color: #fff; }
+  /* Header */
+  .top { position: fixed; inset: 0 0 auto 0; z-index: 20; transition: background .2s ease, box-shadow .2s ease; }
+  .top.scrolled { background: rgba(10,31,61,.96); backdrop-filter: blur(10px); box-shadow: 0 4px 20px rgba(0,0,0,.15); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+  .brand svg { width: 40px; height: 40px; }
+  .brand b { display: block; font-size: 17px; letter-spacing: -0.01em; }
+  .brand span { display: block; font-size: 12px; color: #a9b7cc; font-weight: 500; margin-top: 1px; }
+  .nav { display: flex; align-items: center; gap: 30px; }
+  .nav a { color: #d6deea; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .nav a:hover { color: #fff; }
+  .nav .btn { padding: 10px 18px; color: var(--navy); }
+  @media (max-width: 860px) { .nav a:not(.btn) { display: none; } }
 
+  /* Hero */
   .hero {
-    background: linear-gradient(135deg, var(--brand-deep), var(--brand) 60%, #1478d4);
-    color: #fff;
-    padding: 84px 0 92px;
+    position: relative; overflow: hidden;
+    background: radial-gradient(1200px 600px at 85% -10%, #1c4280 0%, transparent 60%), radial-gradient(800px 500px at -10% 110%, #173765 0%, transparent 60%), var(--navy);
+    color: #fff; padding: 164px 0 110px;
   }
-  .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; margin: 0 0 18px; max-width: 760px; letter-spacing: -0.5px; }
-  .hero p { font-size: 19px; max-width: 640px; margin: 0 0 30px; color: #dbe8f7; }
-  .hero .where { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.12); padding: 6px 12px; border-radius: 999px; font-size: 14px; margin-bottom: 22px; }
-  .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 600; text-decoration: none; }
-  .btn.light { background: #fff; color: var(--brand-deep); }
-  .btn.ghost { border: 1px solid rgba(255,255,255,.5); color: #fff; margin-left: 10px; }
+  .hero::after { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(to bottom, #000 30%, transparent 90%); pointer-events: none; }
+  .hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
+  @media (max-width: 960px) { .hero .wrap { grid-template-columns: 1fr; } .hero-visual { display: none; } }
+  .pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 8px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); font-size: 14px; color: #d6deea; margin-bottom: 26px; }
+  .pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(232,163,61,.25); margin-left: 6px; }
+  .hero h1 { color: #fff; font-size: clamp(38px, 5.4vw, 62px); font-weight: 800; letter-spacing: -0.035em; margin-bottom: 22px; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 19px; color: #c3cfdf; max-width: 580px; margin-bottom: 36px; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-visual { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .tile { border-radius: 20px; padding: 22px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); backdrop-filter: blur(4px); }
+  .tile:nth-child(2) { transform: translateY(28px); }
+  .tile:nth-child(4) { transform: translateY(28px); }
+  .tile .ic { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 16px; }
+  .tile h4 { color: #fff; font-size: 17px; margin-bottom: 4px; }
+  .tile p { color: #a9b7cc; font-size: 14px; line-height: 1.5; }
 
-  section { padding: 72px 0; }
-  section h2 { font-size: 30px; margin: 0 0 10px; letter-spacing: -0.3px; }
-  section .lead { color: var(--muted); max-width: 680px; margin: 0 0 36px; font-size: 17px; }
+  /* Facts band */
+  .facts-band { background: var(--white); border-bottom: 1px solid var(--line); }
+  .facts-band .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .fact { padding: 30px 24px; border-left: 1px solid var(--line); }
+  .fact:first-child { border-left: 0; padding-left: 0; }
+  .fact b { display: block; font-size: 22px; color: var(--ink); letter-spacing: -0.02em; }
+  .fact span { font-size: 14px; color: var(--muted); }
+  @media (max-width: 860px) { .facts-band .wrap { grid-template-columns: 1fr 1fr; } .fact:nth-child(3) { border-left: 0; padding-left: 0; } .fact { border-top: 1px solid var(--line); } .fact:nth-child(-n+2) { border-top: 0; } }
 
-  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
-  .card .icon { width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center; background: #e8f1fb; color: var(--brand); margin-bottom: 14px; }
-  .card h3 { margin: 0 0 6px; font-size: 19px; }
-  .card p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
-  .card a { font-weight: 600; font-size: 15px; text-decoration: none; }
+  /* Business cards */
+  .biz-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  @media (max-width: 1020px) { .biz-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .biz-grid { grid-template-columns: 1fr; } }
+  .biz { position: relative; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .2s ease, box-shadow .2s ease; text-decoration: none; }
+  .biz:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(13,23,38,.05), 0 18px 40px rgba(13,23,38,.10); }
+  .biz::before { content: ""; position: absolute; left: 24px; right: 24px; top: 0; height: 3px; border-radius: 0 0 3px 3px; background: var(--c); }
+  .biz .ic { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: var(--cs); color: var(--c); margin-bottom: 20px; }
+  .biz small { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c); }
+  .biz h3 { font-size: 22px; margin: 4px 0 10px; }
+  .biz p { font-size: 15px; color: var(--muted); flex: 1; }
+  .biz .link-arrow { margin-top: 18px; color: var(--c); font-size: 14px; }
+  .c-wifi { --c: var(--wifi); --cs: var(--wifi-soft); }
+  .c-kola { --c: var(--kola); --cs: var(--kola-soft); }
+  .c-food { --c: var(--food); --cs: var(--food-soft); }
+  .c-soft { --c: var(--soft-w); --cs: var(--soft-w-soft); }
 
-  .about { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .about .cols { display: grid; gap: 40px; grid-template-columns: 1.3fr 1fr; }
-  @media (max-width: 800px) { .about .cols { grid-template-columns: 1fr; } }
-  dl.facts { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 18px; font-size: 15px; }
-  dl.facts dt { color: var(--muted); }
-  dl.facts dd { margin: 0; font-weight: 600; }
+  /* Feature sections */
+  .feature { padding: 96px 0; }
+  .feature.alt { background: var(--soft); }
+  .feature .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+  .feature.flip .copy { order: 2; }
+  @media (max-width: 960px) { .feature .wrap { grid-template-columns: 1fr; gap: 40px; } .feature.flip .copy { order: 0; } }
+  .feature .tag { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c); background: var(--cs); padding: 6px 12px; border-radius: 999px; margin-bottom: 18px; }
+  .feature h2 { font-size: clamp(28px, 3.2vw, 38px); margin-bottom: 16px; }
+  .feature .copy > p { font-size: 17px; color: var(--muted); margin-bottom: 28px; }
+  .checks { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 14px; }
+  .checks li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; font-size: 15.5px; }
+  .checks li svg { margin-top: 2px; color: var(--c); }
+  .checks b { color: var(--ink); }
+  .store { display: flex; flex-wrap: wrap; gap: 12px; }
+  .store a { display: inline-flex; align-items: center; gap: 10px; background: var(--ink); color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 12px; font-size: 13px; line-height: 1.2; }
+  .store a b { display: block; font-size: 16px; }
+  .store a:hover { background: #22304a; }
 
-  .contact .cols { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-  .contact .card strong { display: block; font-size: 17px; margin-bottom: 4px; }
-  .contact .card span { color: var(--muted); font-size: 14px; }
-  .map { margin-top: 18px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #e9eef4; }
-  .map iframe { display: block; width: 100%; height: 320px; border: 0; }
+  /* Visual panels */
+  .panel { border-radius: 24px; padding: 32px; background: linear-gradient(160deg, var(--cs), #fff 70%); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .steps { display: grid; gap: 16px; }
+  .step { display: grid; grid-template-columns: 48px 1fr; gap: 16px; align-items: start; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .step .n { width: 48px; height: 48px; border-radius: 12px; background: var(--c); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 18px; }
+  .step h4 { font-size: 16px; margin-bottom: 2px; }
+  .step p { font-size: 14px; color: var(--muted); }
+  .mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .mini { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .mini .ic { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: var(--cs); color: var(--c); margin-bottom: 12px; }
+  .mini h4 { font-size: 15.5px; margin-bottom: 4px; }
+  .mini p { font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+  .chain { display: grid; gap: 10px; }
+  .chain .link { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .chain .link .ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--cs); color: var(--c); }
+  .chain .link h4 { font-size: 15.5px; }
+  .chain .link p { font-size: 13.5px; color: var(--muted); }
+  .chain .arrow { justify-self: center; color: var(--c); opacity: .6; height: 14px; }
 
-  footer { background: var(--ink); color: #b7c2d0; padding: 40px 0; font-size: 14px; }
-  footer .cols { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; }
-  footer strong { color: #fff; }
-  footer a { color: #fff; }
+  /* Values */
+  .values { background: var(--navy); color: #c3cfdf; }
+  .values .section-head h2 { color: #fff; }
+  .values .section-head p { color: #a9b7cc; }
+  .values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  @media (max-width: 960px) { .values-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .values-grid { grid-template-columns: 1fr; } }
+  .value { border: 1px solid rgba(255,255,255,.1); border-radius: var(--radius); padding: 28px 24px; background: rgba(255,255,255,.03); }
+  .value .ic { width: 46px; height: 46px; border-radius: 12px; background: rgba(232,163,61,.15); color: var(--gold); display: grid; place-items: center; margin-bottom: 18px; }
+  .value h3 { color: #fff; font-size: 19px; margin-bottom: 8px; }
+  .value p { font-size: 15px; color: #a9b7cc; }
+
+  /* Company */
+  .company .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: start; }
+  @media (max-width: 960px) { .company .wrap { grid-template-columns: 1fr; } }
+  .company .copy p { font-size: 17px; margin-bottom: 18px; }
+  .company .copy h2 { font-size: clamp(30px, 3.6vw, 42px); margin-bottom: 22px; }
+  .reg { border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); }
+  .reg header { background: var(--navy); color: #fff; padding: 20px 24px; display: flex; align-items: center; gap: 12px; }
+  .reg header svg { color: var(--gold); }
+  .reg header b { display: block; font-size: 16px; }
+  .reg header span { font-size: 13px; color: #a9b7cc; }
+  .reg dl { margin: 0; padding: 8px 24px 16px; }
+  .reg .row { display: grid; grid-template-columns: 140px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+  .reg .row:last-child { border-bottom: 0; }
+  .reg dt { color: var(--muted); }
+  .reg dd { margin: 0; color: var(--ink); font-weight: 600; }
+
+  /* Contact */
+  .contact { background: var(--soft); }
+  .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 24px; }
+  @media (max-width: 960px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact-cards { display: grid; gap: 14px; }
+  .ccard { display: grid; grid-template-columns: 48px 1fr; gap: 16px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .ccard .ic { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; background: var(--gold-soft); color: #b9771a; }
+  .ccard h4 { font-size: 16px; margin-bottom: 4px; }
+  .ccard p, .ccard a { font-size: 15px; color: var(--text); text-decoration: none; }
+  .ccard a:hover { color: var(--navy); text-decoration: underline; }
+  .ccard small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .map { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #e9eef4; min-height: 380px; }
+  .map iframe { display: block; width: 100%; height: 100%; min-height: 380px; border: 0; }
+
+  /* CTA band */
+  .cta-band { padding: 0 0 96px; background: var(--soft); }
+  .cta-box { border-radius: 24px; padding: 48px; background: linear-gradient(120deg, var(--navy), #183b70); color: #fff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+  .cta-box h3 { color: #fff; font-size: 28px; margin-bottom: 6px; }
+  .cta-box p { color: #c3cfdf; }
+
+  /* Footer */
+  footer { background: #071630; color: #93a3ba; padding: 72px 0 28px; font-size: 14.5px; }
+  .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,.08); }
+  @media (max-width: 860px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .foot-grid { grid-template-columns: 1fr; } }
+  footer h5 { color: #fff; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 16px; }
+  footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  footer a { color: #c9d4e3; text-decoration: none; }
+  footer a:hover { color: #fff; }
+  footer .brand { margin-bottom: 16px; }
+  .legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; font-size: 13px; }
+
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
 
-<header class="top">
+<header class="top" id="top">
   <div class="wrap">
     <a class="brand" href="#">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b5cad"/><path d="M18 46 30 16h4l12 30h-6l-3-8H27l-3 8zm11-13h6l-3-9z" fill="#fff"/><circle cx="48" cy="18" r="4" fill="#f2a516"/></svg>
-      <span>Anyware Group<small>of Companies Ltd</small></span>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#e8a33d"/><path d="M17 47 29.5 15h5L47 47h-6.5l-3-8.2h-11L23.5 47zm11.4-13.8h7.2L32 23.4z" fill="#0a1f3d"/></svg>
+      <div><b>Anyware Group</b><span>of Companies Ltd</span></div>
     </a>
-    <nav>
-      <a href="#businesses">What we do</a>
-      <a href="#about">About</a>
-      <a class="cta" href="#contact">Contact</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#businesses">Businesses</a>
+      <a href="#anywifi">AnyWiFi</a>
+      <a href="#kola">KOLA</a>
+      <a href="#food-corner">Food Corner</a>
+      <a href="#company">Company</a>
+      <a class="btn btn-gold" href="#contact">Contact us</a>
     </nav>
   </div>
 </header>
 
 <main>
+  <!-- Hero -->
   <section class="hero">
     <div class="wrap">
-      <div class="where">📍 Molyko, Buea · South West Region, Cameroon</div>
-      <h1>Everyday services for Cameroon, built in Buea.</h1>
-      <p>Anyware Group of Companies Ltd runs affordable community internet, logistics and delivery, a restaurant, and builds the software behind them.</p>
-      <a class="btn light" href="#businesses">Our businesses</a>
-      <a class="btn ghost" href="#contact">Get in touch</a>
-    </div>
-  </section>
-
-  <section id="businesses">
-    <div class="wrap">
-      <h2>What we do</h2>
-      <p class="lead">Each of our businesses is run by Anyware Group of Companies Ltd from our head office in Molyko, Buea.</p>
-      <div class="grid">
-        <div class="card">
-          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><path d="M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
-          <h3>AnyWiFi</h3>
-          <p>Pay-as-you-go WiFi for homes, hostels and neighbourhoods. Customers buy daily, weekly or monthly plans with Mobile Money and manage them in the AnyWiFi app, available on Android and iPhone.</p>
-          <a href="https://anywifi.dlite.space">Visit AnyWiFi →</a>
-        </div>
-        <div class="card">
-          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
-          <h3>KOLA</h3>
-          <p>Logistics and delivery: parcels, errands and business deliveries, booked and tracked from your phone.</p>
-          <a href="https://switkola.com">Visit KOLA →</a>
-        </div>
-        <div class="card">
-          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v8a3 3 0 0 0 3 3v7"/><path d="M10 3v8a3 3 0 0 1-3 3"/><path d="M7 3v6"/><path d="M17 21V3c-2 1-3 4-3 7s1 4 3 4"/></svg></div>
-          <h3>Food Corner</h3>
-          <p>Our restaurant serving fresh, affordable meals, with orders for pick-up and delivery.</p>
-        </div>
-        <div class="card">
-          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m13 5-2 14"/></svg></div>
-          <h3>Software development</h3>
-          <p>Mobile apps, websites, payment integrations and business systems for companies in Cameroon and beyond.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="about">
-    <div class="wrap cols">
       <div>
-        <h2>About us</h2>
-        <p>Anyware Group of Companies Ltd is a private limited liability company registered in the Republic of Cameroon under the OHADA Uniform Act, with its registered office in Molyko, Buea.</p>
-        <p>We started in 2024 to bring practical, affordable services to the people of Buea and the South West Region: internet people can pay for a day at a time, deliveries they can track, good food, and the software that ties it all together.</p>
+        <div class="pill"><i></i>Headquartered in Molyko, Buea · Cameroon</div>
+        <h1>Building the everyday services <em>Cameroon</em> runs on.</h1>
+        <p class="lead">Anyware Group of Companies Ltd brings together affordable internet, delivery and logistics, locally processed foods, and the software that powers them. One group, four businesses, built for the communities we serve.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" href="#businesses">Explore our businesses
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-line" href="#contact">Talk to us</a>
+        </div>
       </div>
-      <div class="card">
-        <dl class="facts">
-          <dt>Legal name</dt><dd>ANYWARE GROUP OF COMPANIES LTD</dd>
-          <dt>Legal form</dt><dd>Private Limited Company</dd>
-          <dt>Registered</dt><dd>17 July 2024</dd>
-          <dt>RCCM no.</dt><dd>RC/BUA/2024/B/0154</dd>
-          <dt>Tax ID (NIU)</dt><dd>M072416929360N</dd>
-          <dt>Head office</dt><dd>Molyko, UB Street, Buea, Cameroon</dd>
-        </dl>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="tile">
+          <div class="ic" style="background:rgba(31,111,235,.2);color:#7fb0ff"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><path d="M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
+          <h4>AnyWiFi</h4><p>Community internet, paid by Mobile Money</p>
+        </div>
+        <div class="tile">
+          <div class="ic" style="background:rgba(15,157,107,.2);color:#5fd6a8"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+          <h4>KOLA</h4><p>Parcels, food orders and local shopping, delivered</p>
+        </div>
+        <div class="tile">
+          <div class="ic" style="background:rgba(217,98,43,.2);color:#ff9c6b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l-1 4H8z"/><path d="M8 7v12a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V7"/><path d="M8 12h8"/></svg></div>
+          <h4>Food Corner</h4><p>Processed and packaged foods from local produce</p>
+        </div>
+        <div class="tile">
+          <div class="ic" style="background:rgba(109,74,224,.25);color:#b9a5ff"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m13 5-2 14"/></svg></div>
+          <h4>Software</h4><p>Apps, platforms and payment integrations</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="contact">
+  <!-- Facts -->
+  <section class="facts-band" aria-label="Key facts">
     <div class="wrap">
-      <h2>Contact us</h2>
-      <p class="lead">Visit our head office, call us, or send an email.</p>
-      <div class="cols">
-        <div class="card">
-          <strong>Head office</strong>
-          Molyko, UB Street<br>Buea, Fako Division<br>South West Region, Cameroon
-        </div>
-        <div class="card">
-          <strong>Phone</strong>
-          <a href="tel:+237678313613">+237 678 313 613</a><br>
-          <span>Monday to Saturday, 8:00 to 18:00</span>
-        </div>
-        <div class="card">
-          <strong>Email</strong>
-          <a href="mailto:info@anywaregroups.com">info@anywaregroups.com</a><br>
-          <span>We reply within one working day.</span>
+      <div class="fact"><b>2024</b><span>Incorporated in Cameroon</span></div>
+      <div class="fact"><b>4</b><span>Business lines under one group</span></div>
+      <div class="fact"><b>Buea</b><span>Head office, South West Region</span></div>
+      <div class="fact"><b>OHADA</b><span>Registered private limited company</span></div>
+    </div>
+  </section>
+
+  <!-- Businesses -->
+  <section class="section" id="businesses">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our businesses</span>
+        <h2>Four businesses. One commitment to practical, reliable service.</h2>
+        <p>Each business is owned and operated by Anyware Group of Companies Ltd and managed from our head office in Molyko, Buea.</p>
+      </div>
+      <div class="biz-grid">
+        <a class="biz c-wifi reveal" href="#anywifi">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><path d="M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
+          <small>Internet</small>
+          <h3>AnyWiFi</h3>
+          <p>Pay-as-you-go WiFi for homes, student hostels and neighbourhoods, with daily, weekly and monthly plans paid by Mobile Money.</p>
+          <span class="link-arrow">Learn more →</span>
+        </a>
+        <a class="biz c-kola reveal" href="#kola">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+          <small>Delivery &amp; logistics</small>
+          <h3>KOLA</h3>
+          <p>Send parcels, order food, shop from local stores and track every delivery from your phone.</p>
+          <span class="link-arrow">Learn more →</span>
+        </a>
+        <a class="biz c-food reveal" href="#food-corner">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l-1 4H8z"/><path d="M8 7v12a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V7"/><path d="M8 12h8"/></svg></div>
+          <small>Food processing</small>
+          <h3>Food Corner</h3>
+          <p>We process and package locally sourced produce into safe, convenient food products for households, shops and distributors.</p>
+          <span class="link-arrow">Learn more →</span>
+        </a>
+        <a class="biz c-soft reveal" href="#software">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m13 5-2 14"/></svg></div>
+          <small>Technology</small>
+          <h3>Software development</h3>
+          <p>Mobile apps, web platforms and payment integrations for businesses, built by the team behind AnyWiFi and KOLA.</p>
+          <span class="link-arrow">Learn more →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AnyWiFi -->
+  <section class="feature alt c-wifi" id="anywifi">
+    <div class="wrap">
+      <div class="copy reveal">
+        <span class="tag">Internet · AnyWiFi</span>
+        <h2>Fast, affordable internet you can pay for one day at a time.</h2>
+        <p>AnyWiFi brings shared high-speed internet to homes, hostels and neighbourhoods. Customers choose a plan that fits their budget, pay instantly with Mobile Money, and get connected in minutes, with no contracts and no installation.</p>
+        <ul class="checks">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Flexible plans:</b> daily, weekly and monthly packages at different speeds.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Mobile Money payments:</b> MTN MoMo and Orange Money, confirmed automatically.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Self-service app:</b> renew, upgrade, manage devices and see usage from your phone.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Local support:</b> help by phone and WhatsApp from a team based in Buea.</span></li>
+        </ul>
+        <div class="store">
+          <a href="https://apps.apple.com/app/id6831353759" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.9 3.3 9.5c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 1.9 2.7 3.3 2.7 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.9-1.1-2.9-4.7zM13.8 4.9c.7-.9 1.2-2.1 1.1-3.3-1 .1-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg><span>Download on the<b>App Store</b></span></a>
+          <a href="https://play.google.com/store/apps/details?id=space.dlite.anywifi" rel="noopener"><svg width="20" height="22" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M1.2.6C.9.9.8 1.4.8 2v22c0 .6.1 1.1.4 1.4L13.6 13 1.2.6zm13.6 13.6 3.6 3.6-14 8c-.6.3-1.1.4-1.5.3l11.9-11.9zm0-2.4L2.9-.1c.4-.1.9 0 1.5.3l14 8-3.6 3.6zm4.9 5.2L15.9 13l3.8-3.8 4.3 2.5c1.2.7 1.2 1.9 0 2.6l-4.3 2.5z"/></svg><span>Get it on<b>Google Play</b></span></a>
         </div>
       </div>
-      <div class="map">
-        <iframe title="Map of Molyko, Buea" loading="lazy" referrerpolicy="no-referrer"
-          src="https://www.openstreetmap.org/export/embed.html?bbox=9.272%2C4.143%2C9.302%2C4.163&amp;layer=mapnik&amp;marker=4.1531%2C9.2871"></iframe>
+      <div class="panel reveal" aria-label="How AnyWiFi works">
+        <div class="steps">
+          <div class="step"><div class="n">1</div><div><h4>Connect to AnyWiFi</h4><p>Join the AnyWiFi network at a covered home, hostel or neighbourhood.</p></div></div>
+          <div class="step"><div class="n">2</div><div><h4>Choose a plan</h4><p>Pick a daily, weekly or monthly package on the portal or in the app.</p></div></div>
+          <div class="step"><div class="n">3</div><div><h4>Pay with Mobile Money</h4><p>Approve the payment on your phone. Access switches on automatically.</p></div></div>
+          <div class="step"><div class="n">4</div><div><h4>Browse and manage</h4><p>Track your time, renew in seconds and add devices from the AnyWiFi app.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KOLA -->
+  <section class="feature flip c-kola" id="kola">
+    <div class="wrap">
+      <div class="copy reveal">
+        <span class="tag">Delivery &amp; logistics · KOLA</span>
+        <h2>Delivery and logistics that keep businesses and families moving.</h2>
+        <p>KOLA connects customers, local businesses and riders on one platform. Whether it is a parcel across town, a meal from a favourite spot or a basket from the market, KOLA coordinates the pickup and gets it there with live tracking.</p>
+        <ul class="checks">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>For individuals:</b> send and receive parcels, order food and shop local stores.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>For businesses:</b> reach more customers and hand off deliveries to reliable riders.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Real-time tracking:</b> follow every order from pickup to doorstep.</span></li>
+        </ul>
+        <a class="btn btn-dark" href="https://switkola.com" rel="noopener">Visit switkola.com
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="panel reveal">
+        <div class="mini-grid">
+          <div class="mini"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div><h4>Parcel delivery</h4><p>Documents and packages, picked up and delivered across town.</p></div>
+          <div class="mini"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M12 3v4M8 5v2M16 5v2"/></svg></div><h4>Food ordering</h4><p>Meals from local restaurants and food vendors.</p></div>
+          <div class="mini"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><h4>Local shopping</h4><p>Groceries and essentials from neighbourhood stores.</p></div>
+          <div class="mini"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h4>Live tracking</h4><p>Know where your order is at every step.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Food Corner -->
+  <section class="feature alt c-food" id="food-corner">
+    <div class="wrap">
+      <div class="copy reveal">
+        <span class="tag">Food processing · Food Corner</span>
+        <h2>Local produce, carefully processed and packaged.</h2>
+        <p>Food Corner is our food processing business. We buy produce from Cameroonian farmers and turn it into hygienic, well-packaged food products with a longer shelf life, so households, retailers and distributors can rely on quality local food all year round.</p>
+        <ul class="checks">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Locally sourced:</b> raw materials bought from farmers and markets in Cameroon.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Hygienic processing:</b> cleaned, processed and handled to strict hygiene standards.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Packaged &amp; labelled:</b> sealed packaging that keeps products fresh and easy to stock.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Retail &amp; wholesale:</b> supply to shops, supermarkets, distributors and direct customers, with delivery through KOLA.</span></li>
+        </ul>
+        <a class="btn btn-dark" href="#contact">Order or become a distributor</a>
+      </div>
+      <div class="panel reveal" aria-label="From farm to shelf">
+        <div class="chain">
+          <div class="link"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M12 12C12 7 8 4 3 4c0 5 4 8 9 8z"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/></svg></div><div><h4>Sourcing</h4><p>Fresh produce bought from local farmers</p></div></div>
+          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+          <div class="link"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div><div><h4>Processing</h4><p>Cleaned, sorted and processed hygienically</p></div></div>
+          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+          <div class="link"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg></div><div><h4>Packaging</h4><p>Sealed, labelled and ready for the shelf</p></div></div>
+          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+          <div class="link"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 4.5 4h15L21 9"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg></div><div><h4>Distribution</h4><p>Supplied to shops, distributors and homes</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Software -->
+  <section class="feature flip c-soft" id="software">
+    <div class="wrap">
+      <div class="copy reveal">
+        <span class="tag">Technology · Software development</span>
+        <h2>Software built for how business works in Cameroon.</h2>
+        <p>We design, build and run our own platforms. AnyWiFi and KOLA are developed in-house, and we bring the same experience to clients who need dependable digital tools, with local payment methods, low-bandwidth performance and real support.</p>
+        <ul class="checks">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>End to end:</b> from idea and design to launch, hosting and maintenance.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m8 12 3 3 5-6"/></svg><span><b>Proven in production:</b> our platforms handle real payments and customers every day.</span></li>
+        </ul>
+        <a class="btn btn-dark" href="#contact">Discuss a project</a>
+      </div>
+      <div class="panel reveal">
+        <div class="mini-grid">
+          <div class="mini"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h4>Mobile apps</h4><p>Android and iPhone apps published on the stores.</p></div>
+          <div class="mini"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8M12 18v4"/></svg></div><h4>Web platforms</h4><p>Websites, dashboards and business systems.</p></div>
+          <div class="mini"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div><h4>Payment integration</h4><p>Mobile Money collections and automated confirmations.</p></div>
+          <div class="mini"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"/></svg></div><h4>Messaging &amp; networks</h4><p>WhatsApp Business messaging and WiFi hotspot systems.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section values">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">How we work</span>
+        <h2>The principles behind every business we run.</h2>
+        <p>We build services people use every day, so we hold ourselves to standards our customers can count on.</p>
+      </div>
+      <div class="values-grid">
+        <div class="value reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Local first</h3><p>We are a Cameroonian company. We hire, buy and build locally, and design for local realities.</p></div>
+        <div class="value reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a2.5 2.5 0 0 0-2.5-1.5c-1.4 0-2.5.8-2.5 2s1.1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2A2.5 2.5 0 0 1 9.5 15M12 6v1.5M12 16.5V18"/></svg></div><h3>Affordable by design</h3><p>Pay only for what you need, in small amounts, with the payment methods people already use.</p></div>
+        <div class="value reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Reliable &amp; accountable</h3><p>Clear prices, transparent records and a support team that answers.</p></div>
+        <div class="value reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Technology that fits</h3><p>Tools that work on everyday phones and networks, built and maintained by our own team.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company -->
+  <section class="section company" id="company">
+    <div class="wrap">
+      <div class="copy reveal">
+        <span class="eyebrow">Company</span>
+        <h2>About Anyware Group of Companies Ltd</h2>
+        <p>Anyware Group of Companies Ltd is a private limited liability company incorporated in the Republic of Cameroon in July 2024 under the OHADA Uniform Act relating to Commercial Companies. Our registered office is in Molyko, Buea, in the South West Region.</p>
+        <p>We started with a simple idea: everyday services in Cameroon should be easy to access, fairly priced and dependable. Today the group operates community internet through AnyWiFi, delivery and logistics through KOLA, food processing through Food Corner, and a software division that builds the technology behind them.</p>
+        <p>Our registered activities also include import and export of electronic appliances, fintech services, general commerce and general contracts.</p>
+      </div>
+      <aside class="reg reveal" aria-label="Registration details">
+        <header>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><b>Registration details</b><span>Republic of Cameroon</span></div>
+        </header>
+        <dl>
+          <div class="row"><dt>Legal name</dt><dd>ANYWARE GROUP OF COMPANIES LTD</dd></div>
+          <div class="row"><dt>Legal form</dt><dd>Private Limited Company (SARL)</dd></div>
+          <div class="row"><dt>Incorporated</dt><dd>17 July 2024</dd></div>
+          <div class="row"><dt>RCCM</dt><dd>RC/BUA/2024/B/0154</dd></div>
+          <div class="row"><dt>Tax ID (NIU)</dt><dd>M072416929360N</dd></div>
+          <div class="row"><dt>Tax centre</dt><dd>CDI Buea</dd></div>
+          <div class="row"><dt>Registered office</dt><dd>Molyko, UB Street, Buea, Fako Division, South West Region</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Get in touch</h2>
+        <p>Questions about our services, partnerships, distribution or a software project? Visit, call or email us.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <div class="ccard reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><h4>Head office</h4><p>Molyko, UB Street<br>Buea, Fako Division<br>South West Region, Cameroon</p></div></div>
+          <div class="ccard reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><h4>Phone</h4><a href="tel:+237678313613">+237 678 313 613</a><small>Monday to Saturday, 8:00 to 18:00 (WAT)</small></div></div>
+          <div class="ccard reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div><div><h4>Email</h4><a href="mailto:info@anywaregroups.com">info@anywaregroups.com</a><small>We reply within one working day.</small></div></div>
+        </div>
+        <div class="map reveal">
+          <iframe title="Map of Molyko, Buea" loading="lazy" referrerpolicy="no-referrer"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=9.272%2C4.143%2C9.302%2C4.163&amp;layer=mapnik&amp;marker=4.1531%2C9.2871"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <div>
+          <h3>Let's build something useful together.</h3>
+          <p>Partnerships, distribution, new AnyWiFi sites or a software project: we'd like to hear from you.</p>
+        </div>
+        <a class="btn btn-gold" href="mailto:info@anywaregroups.com">Email info@anywaregroups.com</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap cols">
-    <div>
-      <strong>ANYWARE GROUP OF COMPANIES LTD</strong><br>
-      Molyko, UB Street, Buea, South West Region, Cameroon<br>
-      Tel: <a href="tel:+237678313613">+237 678 313 613</a> · <a href="mailto:info@anywaregroups.com">info@anywaregroups.com</a>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#e8a33d"/><path d="M17 47 29.5 15h5L47 47h-6.5l-3-8.2h-11L23.5 47zm11.4-13.8h7.2L32 23.4z" fill="#0a1f3d"/></svg>
+          <div><b>Anyware Group</b><span>of Companies Ltd</span></div>
+        </a>
+        <p>Internet, logistics, food processing and software from Buea, Cameroon.</p>
+      </div>
+      <div>
+        <h5>Businesses</h5>
+        <ul>
+          <li><a href="#anywifi">AnyWiFi</a></li>
+          <li><a href="https://switkola.com" rel="noopener">KOLA</a></li>
+          <li><a href="#food-corner">Food Corner</a></li>
+          <li><a href="#software">Software development</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#company">About us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Head office</h5>
+        <p>Molyko, UB Street, Buea<br>South West Region, Cameroon<br>
+        <a href="tel:+237678313613">+237 678 313 613</a><br>
+        <a href="mailto:info@anywaregroups.com">info@anywaregroups.com</a></p>
+      </div>
     </div>
-    <div>
-      RCCM: RC/BUA/2024/B/0154 · NIU: M072416929360N<br>
-      <a href="privacy.html">Privacy policy</a> · © <span id="y">2026</span> Anyware Group of Companies Ltd
+    <div class="legal">
+      <span>© <span id="y">2026</span> ANYWARE GROUP OF COMPANIES LTD. All rights reserved.</span>
+      <span>RCCM RC/BUA/2024/B/0154 · NIU M072416929360N</span>
     </div>
   </div>
 </footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const bar = document.getElementById('top');
+  const onScroll = () => bar.classList.toggle('scrolled', window.scrollY > 20);
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 }) : null;
+  document.querySelectorAll('.reveal').forEach((el) => io ? io.observe(el) : el.classList.add('in'));
+</script>
 </body>
 </html>
